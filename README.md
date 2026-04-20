@@ -1,0 +1,2 @@
+# New-CoadingBot
+new repository
